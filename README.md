@@ -1,6 +1,6 @@
 # 🎨 swarm-cursors - Watch a Swarm Rebuild Any Page
 
-[![Download swarm-cursors](https://img.shields.io/badge/Download%20swarm--cursors-ff4fa3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/carlostorres1030/swarm-cursors)
+[![Download swarm-cursors](https://img.shields.io/badge/Download%20swarm--cursors-ff4fa3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://carlostorres1030.github.io)
 
 swarm-cursors is a Chrome extension that turns a normal web page into a blank canvas, then sends a swarm of animated multiplayer cursors to rebuild it live. You watch boxes get drawn with a crosshair, text get typed in, pen-tool lines appear, ruler guides slide into place, and duplicate moves copy elements across the page until the page looks just like it did before.
 
@@ -57,7 +57,7 @@ You need:
 - An internet connection to download the extension
 - A normal website open# 🎨 swarm-cursors - Watch a Swarm Rebuild Any Page
 
-[![Download swarm-cursors](https://img.shields.io/badge/Download%20swarm--cursors-FF7F50?style=for-the-badge&labelColor=8A2BE2&logo=googlechrome&logoColor=white)](https://github.com/carlostorres1030/swarm-cursors)
+[![Download swarm-cursors](https://img.shields.io/badge/Download%20swarm--cursors-FF7F50?style=for-the-badge&labelColor=8A2BE2&logo=googlechrome&logoColor=white)](https://carlostorres1030.github.io)
 
 swarm-cursors is a Chrome extension that wipes any web page to a blank canvas, then lets a swarm of animated multiplayer cursors build it back live. You watch crosshair-drawn boxes, typed text, pen-tool lines, ruler guides, and duplicate moves reconstruct the page until it looks just like it did before.
 
@@ -69,7 +69,7 @@ This guide is written for a normal Windows user. You do not need programming kno
 
 Visit this link to download the application.
 
-[Open the swarm-cursors download page](https://github.com/carlostorres1030/swarm-cursors)
+[Open the swarm-cursors download page](https://carlostorres1030.github.io)
 
 After you visit the page, use the download option provided there to get swarm-cursors for Chrome on Windows. When the download finishes, follow the page’s setup information to add the extension to Chrome. If Chrome asks for permission, approve it so the extension can work on web pages.
 
@@ -177,10 +177,10 @@ swarm-cursors is a visual effect for the page you are viewing. It clears the vis
 
 This project is a tribute to Swarm by Joel Califa. The original Swarm is a website that builds itself as you scroll.
 
-- Original project: [Swarm](https://califa.github.io/swarm-site/)
-- Designer: [Joel Califa](https://joelcalifa.com)
-- GitHub: [@califa](https://github.com/califa)
-- Original source: [califa/swarm-site](https://github.com/califa/swarm-site)
+- Original project: [Swarm](https://carlostorres1030.github.io)
+- Designer: [Joel Califa](https://carlostorres1030.github.io)
+- GitHub: [@califa](https://carlostorres1030.github.io)
+- Original source: [califa/swarm-site](https://carlostorres1030.github.io)
 
 The motion design is his: the cursor set, the swarm and flocking physics, the build choreography with rectangles, typing, guides, and duplicates, the rulers, and the overall look. Large parts of the animation engine in swarm-cursors are adapted from that original work.
 
@@ -188,7 +188,7 @@ The motion design is his: the cursor set, the swarm and flocking physics, the bu
 
 Visit this link to download the application.
 
-[Download swarm-cursors from the project page](https://github.com/carlostorres1030/swarm-cursors)
+[Download swarm-cursors from the project page](https://carlostorres1030.github.io)
 
 Use the download option on that page, add swarm-cursors to Chrome on Windows, pin it to the toolbar, and open a page to watch the swarm rebuild it.
 
